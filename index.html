@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرحلة المعرفية - كيف أتوضأ بشكل صحيح؟ | إعداد زيدان بوكمة</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Traditional Arabic', 'Amiri', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 22px;
+            opacity: 0.9;
+        }
+        
+        .student-name-badge {
+            background: #ffc107;
+            color: #1b5e20;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 40px;
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .navbar {
+            background: #1b5e20;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            border-bottom: 3px solid #ffc107;
+        }
+        
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 8px 20px;
+            background: #2e7d32;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .navbar a:hover {
+            background: #ffc107;
+            color: #1b5e20;
+            transform: scale(1.05);
+        }
+        
+        .content {
+            padding: 40px;
+            text-align: right;
+            min-height: 500px;
+        }
+        
+        .content h2 {
+            color: #2e7d32;
+            font-size: 28px;
+            border-right: 5px solid #4caf50;
+            padding-right: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .content h3 {
+            color: #1b5e20;
+            font-size: 24px;
+            margin: 20px 0 10px 0;
+        }
+        
+        .content p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .content ul, .content ol {
+            margin-right: 30px;
+            margin-bottom: 20px;
+        }
+        
+        .content li {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 8px;
+        }
+        
+        .welcome-box, .hadith-box, .task-box, .congrats, .verse, .reflection, .reference-list {
+            background: #f1f8e9;
+            border-radius: 20px;
+            padding: 25px;
+            margin: 20px 0;
+            border-right: 5px solid #4caf50;
+        }
+        
+        .hadith-box {
+            background: #e3f2fd;
+            border-right-color: #2196f3;
+            text-align: center;
+        }
+        
+        .big-question {
+            background: #e3f2fd;
+            padding: 25px;
+            border-radius: 20px;
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .big-question h3 {
+            color: #1565c0;
+            font-size: 24px;
+        }
+        
+        .big-question h2 {
+            color: #0d47a1;
+            border: none;
+            font-size: 28px;
+        }
+        
+        .station {
+            background: #f5f5f5;
+            border-radius: 20px;
+            margin: 25px 0;
+            padding: 20px;
+            border-right: 8px solid #4caf50;
+        }
+        
+        .station h3 {
+            color: #2e7d32;
+            font-size: 26px;
+            margin-bottom: 15px;
+        }
+        
+        .station-icon {
+            font-size: 32px;
+            margin-left: 10px;
+        }
+        
+        .questions {
+            background: #fff8e1;
+            padding: 15px;
+            border-radius: 15px;
+            margin: 15px 0;
+        }
+        
+        .video-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 20px 0;
+            justify-content: center;
+        }
+        
+        .video-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 280px;
+            text-align: center;
+        }
+        
+        .video-card iframe {
+            width: 100%;
+            height: 160px;
+            border: none;
+        }
+        
+        .video-card p {
+            padding: 10px;
+            margin: 0;
+            background: #2e7d32;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .button-start, .link-button {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            font-size: 20px;
+            padding: 12px 35px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 15px 0;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        
+        .button-start:hover, .link-button:hover {
+            background: #2e7d32;
+            transform: scale(1.05);
+        }
+        
+        .link-button {
+            font-size: 16px;
+            padding: 8px 20px;
+            margin: 5px;
+            background: #2196f3;
+        }
+        
+        .link-button:hover {
+            background: #1976d2;
+        }
+        
+        .rubric-table, .requirements-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 16px;
+        }
+        
+        .rubric-table th, .rubric-table td,
+        .requirements-table th, .requirements-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+            vertical-align: top;
+        }
+        
+        .rubric-table th, .requirements-table th {
+            background: #4caf50;
+            color: white;
+        }
+        
+        .rubric-table td:first-child, .requirements-table td:first-child {
+            background: #f1f8e9;
+            font-weight: bold;
+        }
+        
+        .footer {
+            background: #1b5e20;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        .footer .student-name {
+            background: #ffc107;
+            color: #1b5e20;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        
+        .simple-task-box {
+            background: #fff3e0;
+            border-radius: 25px;
+            padding: 30px;
+            text-align: center;
+            margin: 20px 0;
+            border: 2px solid #ff9800;
+        }
+        
+        .simple-task-box h2 {
+            color: #e65100;
+            font-size: 32px;
+            border: none;
+            margin-bottom: 15px;
+        }
+        
+        .checklist-simple {
+            display: inline-block;
+            text-align: right;
+            background: white;
+            padding: 20px 30px;
+            border-radius: 20px;
+            margin: 15px 0;
+        }
+        
+        .checklist-simple li {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        
+        .page {
+            display: none;
+        }
+        
+        .active-page {
+            display: block;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            .header h1 {
+                font-size: 28px;
+            }
+            .navbar a {
+                font-size: 12px;
+                padding: 6px 12px;
+            }
+            .video-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🌟 الرحلة المعرفية 🌟</h1>
+        <p>كيف أتوضأ بشكل صحيح؟</p>
+        <div class="student-name-badge">👨‍🎓 إعداد الطالب: زيدان بوكمة</div>
+    </div>
+    
+    <div class="navbar">
+        <a href="#" onclick="showPage('home')">🏠 الرئيسية</a>
+        <a href="#" onclick="showPage('intro')">📖 المقدمة</a>
+        <a href="#" onclick="showPage('task')">📝 التكليف</a>
+        <a href="#" onclick="showPage('process')">🗺️ العملية</a>
+        <a href="#" onclick="showPage('evaluation')">📊 التقييم</a>
+        <a href="#" onclick="showPage('conclusion')">🎉 الخاتمة</a>
+        <a href="#" onclick="showPage('references')">📚 المراجع</a>
+    </div>
+    
+    <div class="content">
+        <!-- ===================== الصفحة الرئيسية ===================== -->
+        <div id="home" class="page active-page">
+            <div class="welcome-box">
+                <h2>بسم الله الرحمن الرحيم</h2>
+                <p>مرحباً بكم يا أبطال في رحلتنا المعرفية الممتعة!</p>
+                <p>هل تريدون أن تتعلموا كيف تتوضأون مثل النبي ﷺ؟<br>
+                هل تعلمون أن الوضوء هو مفتاح الصلاة؟</p>
+                <p>انضموا إلينا في هذه الرحلة الشيقة حيث سنكتشف معاً خطوات الوضوء الصحيحة،<br>
+                وأركانه، وسننه، وكيف نجعل وضوءنا مقبولاً عند الله.</p>
+                <p><strong>استعدوا للانطلاق! 🚀</strong></p>
+            </div>
+            
+            <div style="text-align: center;">
+                <button class="button-start" onclick="showPage('intro')">ابدأ الرحلة الآن</button>
+            </div>
+            
+            <p style="margin-top: 30px; text-align: center; color: #666;">
+                ✨ هذه الرحلة المعرفية مصممة لطلاب الصف الثالث الابتدائي ✨
+            </p>
+            <p style="text-align: center; color: #2e7d32; font-weight: bold;">
+                👨‍🎓 إعداد الطالب: زيدان بوكمة | جامعة قطر - كلية التربية - قسم التربية الإسلامية
+            </p>
+        </div>
+        
+        <!-- ===================== صفحة المقدمة ===================== -->
+        <div id="intro" class="page">
+            <h2>📖 المقدمة: هل تعلم أن الوضوء مفتاح الصلاة؟</h2>
+            
+            <div class="hadith-box">
+                <p style="font-size: 20px;">قال رسول الله ﷺ:</p>
+                <p style="font-size: 24px; font-weight: bold;">"لا يَقْبَلُ اللَّهُ صَلاةَ أَحَدِكُمْ إِذا أَحْدَثَ حَتَّى يَتَوَضَّأَ"</p>
+                <p>📚 رواه البخاري ومسلم</p>
+            </div>
+            
+            <p>هذا الحديث الشريف يعلمنا أن الوضوء مهم جداً، لأن الصلاة لا تُقبل من غير وضوء!</p>
+            
+            <p><strong>تخيل معي...</strong><br>
+            أنت تريد أن تقف أمام الله وتتحدث معه في الصلاة. ألن تريد أن تكون نظيفاً ومتطهراً؟<br>
+            الوضوء هو الذي يجعلنا طاهرين ونظيفين.</p>
+            
+            <h2>في هذه الرحلة المعرفية ستتعلم:</h2>
+            <ul>
+                <li>✅ ما هو الوضوء؟</li>
+                <li>✅ كم عدد خطوات الوضوء الصحيحة؟</li>
+                <li>✅ ما هي أركان الوضوء التي لا تصح بدونه؟</li>
+                <li>✅ ما هي السنن التي نفعلها لنأخذ أجراً أكبر؟</li>
+                <li>✅ كيف نرسم لوحة جميلة لتعليم الآخرين الوضوء؟</li>
+            </ul>
+            
+            <div class="big-question">
+                <h3>🤔 السؤال الكبير الذي سنبحث عن إجابته:</h3>
+                <h2>كيف أتوضأ وضوءاً صحيحاً مقبولاً عند الله؟</h2>
+            </div>
+            
+            <p><strong>هل أنتم مستعدون؟ فلنبدأ الرحلة! 🎒</strong></p>
+            <div style="text-align: center;">
+                <button class="link-button" onclick="showPage('task')">📝 انتقل إلى التكليف</button>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #2e7d32;">👨‍🎓 إعداد: زيدان بوكمة</p>
+        </div>
+        
+        <!-- ===================== صفحة التكليف (مهمة بسيطة للصف الثالث) ===================== -->
+        <div id="task" class="page">
+            <div class="simple-task-box">
+                <h2>🎨 مهمتك الجميلة</h2>
+                <p style="font-size: 22px;">يا بطل، بعد أن تعلمت خطوات الوضوء، <strong>أريد منك أن ترسم لنا لوحة!</strong></p>
+                
+                <div class="checklist-simple">
+                    <p style="font-size: 20px; font-weight: bold; color: #e65100;">📋 ماذا ترسم في لوحتك؟</p>
+                    <ul style="list-style-type: none; padding-right: 0;">
+                        <li>✅ <strong>ارسم</strong> شخصاً يتوضأ (يمكن أن ترسم نفسك)</li>
+                        <li>✅ <strong>اكتب</strong> بجانب الرسمة: "الوضوء خطوة بخطوة"</li>
+                        <li>✅ <strong>لوّن</strong> لوحتك بألوانك الجميلة</li>
+                        <li>✅ <strong>اكتب</strong> دعاء الوضوء في أسفل اللوحة</li>
+                    </ul>
+                </div>
+                
+                <p style="font-size: 20px; margin-top: 15px;">🎁 <strong>بعد أن تنتهي:</strong><br>
+                خذ لوحتك إلى الصف وشاركها مع معلمتك وأصدقائك!<br>
+                يمكنك أيضاً تعليقها في المنزل لتذكر أسرتك بخطوات الوضوء.</p>
+                
+                <p style="font-size: 24px; margin-top: 20px;">🌟 <strong>بالنسبة للطلاب المتميزين:</strong><br>
+                إذا أردت تحدياً إضافياً، يمكنك عمل مطوية صغيرة تطويها وتعطيها لأصدقائك!</p>
+            </div>
+            
+            <div style="text-align: center;">
+                <a href="https://www.canva.com/" class="link-button" target="_blank">🎨 اضغط لفتح Canva (للتصميم على الكمبيوتر)</a>
+                <button class="link-button" onclick="showPage('process')" style="background: #ff9800;">🗺️ انتقل إلى العملية</button>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #2e7d32;">👨‍🎓 إعداد: زيدان بوكمة</p>
+        </div>
+        
+        <!-- ===================== صفحة العملية ===================== -->
+        <div id="process" class="page">
+            <p style="font-size: 20px;">لإنجاز مهمتك بنجاح، يجب أن تمر بـ <strong>4 محطات</strong>. اتبع الخطوات التالية بالترتيب:</p>
+            
+            <!-- المحطة الأولى -->
+            <div class="station">
+                <h3><span class="station-icon">🚏</span> المحطة الأولى: ماذا تعرف عن الوضوء؟</h3>
+                <p>قبل أن تبدأ البحث، خذ دقيقة للتفكير وأجب عن هذه الأسئلة في دفترك:</p>
+                <div class="questions">
+                    <p>1. متى نتوضأ؟</p>
+                    <p>2. كم مرة تتوضأ في اليوم تقريباً؟</p>
+                    <p>3. لماذا نتوضأ قبل الصلاة؟</p>
+                    <p>4. كيف تشعر بعد أن تتوضأ؟</p>
+                </div>
+                <p>📝 <strong>اكتب إجاباتك في دفتر الأنشطة الخاص بك.</strong></p>
+            </div>
+            
+            <!-- المحطة الثانية: الفيديوهات والقصة المصورة -->
+            <div class="station">
+                <h3><span class="station-icon">🚏</span> المحطة الثانية: اكتشف خطوات الوضوء الصحيحة</h3>
+                <p>الآن حان وقت الاستكشاف! شاهد الفيديوهات التعليمية واقرأ القصة المصورة:</p>
+                
+                <h3 style="font-size: 20px;">📺 فيديوهات تعليم الوضوء:</h3>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <iframe src="https://www.youtube.com/embed/cOzHH58eu40" allowfullscreen></iframe>
+                        <p>🎬 تعلم الوضوء خطوة بخطوة</p>
+                    </div>
+                    <div class="video-card">
+                        <iframe src="https://www.youtube.com/embed/6F1A4cpVmi8" allowfullscreen></iframe>
+                        <p>🎬 الوضوء للأطفال - كلام كيدز</p>
+                    </div>
+                    <div class="video-card">
+                        <iframe src="https://www.youtube.com/embed/_KvNueL8fhU" allowfullscreen></iframe>
+                        <p>🎬 Learn Ablution (Wudu) for Kids</p>
+                    </div>
+                </div>
+                
+                <p>📖 <strong>اقرأ هذه القصة المصورة:</strong><br>
+                <a href="https://www.wonderland-stories.com/stories_pdf/%D9%82%D8%B5%D8%A9%20%D9%87%D9%8A%D8%A7%20%D9%86%D8%AA%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1.pdf" class="link-button" target="_blank">📚 اضغط لقراءة قصة "هيا نتعلم الوضوء" (PDF)</a></p>
+                
+                <div class="questions">
+                    <p><strong>📝 أسئلة للتأمل أثناء البحث:</strong></p>
+                    <p>• كم عدد خطوات الوضوء الأساسية؟</p>
+                    <p>• ما هي الأشياء التي نفعلها أثناء الوضوء؟</p>
+                    <p>• ماذا نقول بعد الانتهاء من الوضوء؟</p>
+                </div>
+            </div>
+            
+            <!-- المحطة الثالثة -->
+            <div class="station">
+                <h3><span class="station-icon">🚏</span> المحطة الثالثة: اختبر معلوماتك</h3>
+                <div class="questions">
+                    <p><strong>السؤال الأول: رتب خطوات الوضوء (ضع الأرقام من 1 إلى 6)</strong></p>
+                    <p>(   ) أغسل وجهي<br>
+                    (   ) أغسل يدي إلى المرفقين<br>
+                    (   ) أمسح رأسي<br>
+                    (   ) أغسل رجلي إلى الكعبين<br>
+                    (   ) أنوي في قلبي أن أتوضأ<br>
+                    (   ) أغسل كفي ثلاث مرات</p>
+                    
+                    <p><strong>السؤال الثاني: صح أم خطأ؟</strong></p>
+                    <p>• يجب غسل القدمين مع الكعبين. (   )<br>
+                    • يكفي مسح جزء من الرأس. (   )<br>
+                    • الوضوء لا يصح بدون نية. (   )</p>
+                    
+                    <p><strong>السؤال الثالث: فكر وأجب</strong><br>
+                    ماذا أفعل إذا نسيت غسل رجلي أثناء الوضوء؟</p>
+                </div>
+            </div>
+            
+            <!-- المحطة الرابعة -->
+            <div class="station">
+                <h3><span class="station-icon">🚏</span> المحطة الرابعة: ارسم لوحتك الجميلة</h3>
+                <p>الآن حان وقت الإبداع! استخدم المعلومات التي جمعتها لرسم لوحة تعليمية رائعة.</p>
+                <p><strong>خطوات الرسم:</strong></p>
+                <ol>
+                    <li>أحضر ورقة بيضاء كبيرة وألوانك الجميلة.</li>
+                    <li>ارسم شخصاً يتوضأ (يمكنك رسم نفسك).</li>
+                    <li>اكتب بجانب كل خطوة: "أغسل يدي"، "أغسل وجهي"، "أمسح رأسي"، "أغسل رجلي".</li>
+                    <li>اكتب دعاء الوضوء في أسفل اللوحة.</li>
+                    <li>لوّن لوحتك بألوانك المفضلة.</li>
+                </ol>
+                <a href="https://www.canva.com/" class="link-button" target="_blank">🎨 اضغط لفتح Canva (للتصميم على الكمبيوتر)</a>
+            </div>
+            
+            <div style="text-align: center;">
+                <button class="link-button" onclick="showPage('evaluation')" style="background: #ff9800;">📊 انتقل إلى التقييم</button>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #2e7d32;">👨‍🎓 إعداد: زيدان بوكمة</p>
+        </div>
+        
+        <!-- ===================== صفحة التقييم ===================== -->
+        <div id="evaluation" class="page">
+            <h2>📊 التقييم: كيف سيتم تقييم لوحتي؟</h2>
+            <p style="font-size: 18px;">ستقوم معلمتك بتقييم لوحتك الجميلة بناءً على هذه المعايير البسيطة:</p>
+            
+            <table class="rubric-table">
+                <tr><th>المعيار</th><th>ممتاز (4)</th><th>جيد جداً (3)</th><th>جيد (2)</th><th>يحتاج تحسين (1)</th></tr>
+                <tr><td>دقة المعلومات</td><td>جميع خطوات الوضوء صحيحة</td><td>خطأ بسيط واحد</td><td>خطآن بسيطان</td><td>أكثر من خطأين</td></tr>
+                <tr><td>الإبداع والرسم</td><td>رسم جميل وألوان رائعة</td><td>رسم جيد</td><td>رسم بسيط</td><td>رسم غير واضح</td></tr>
+                <tr><td>ترتيب الخطوات</td><td>الخطوات مرتبة بشكل صحيح</td><td>ترتيب جيد</td><td>ترتيب مقبول</td><td>ترتيب غير صحيح</td></tr>
+                <tr><td>اكتمال اللوحة</td><td>اللوحة كاملة وجميلة</td><td>عنصر واحد ناقص</td><td>عنصران ناقصان</td><td>عناصر كثيرة ناقصة</td></tr>
+            </table>
+            
+            <p style="font-size: 24px; text-align: center; margin-top: 30px;"><strong>المجموع الكلي: ....../ 16 درجة</strong></p>
+            <p style="text-align: center;">🌟 <strong>مبارك مقدماً!</strong> أنت فنان صغير ومتعلم مجتهد 🌟</p>
+            
+            <div style="text-align: center;">
+                <button class="link-button" onclick="showPage('conclusion')" style="background: #4caf50;">🎉 انتقل إلى الخاتمة</button>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #2e7d32;">👨‍🎓 إعداد: زيدان بوكمة</p>
+        </div>
+        
+        <!-- ===================== صفحة الخاتمة ===================== -->
+        <div id="conclusion" class="page">
+            <div class="congrats" style="background: #e8f5e9; text-align: center;">
+                <h2 style="color: #2e7d32;">🎊 مبارك! لقد أصبحت الآن خبيراً في الوضوء! 🎊</h2>
+            </div>
+            
+            <p>بعد هذه الرحلة الممتعة، تعلمت:</p>
+            <ul>
+                <li>✅ كيف تتوضأ خطوة بخطوة كما علمنا النبي ﷺ</li>
+                <li>✅ ما هي أركان الوضوء التي لا تصح بدونه</li>
+                <li>✅ ما هي السنن التي تجعل وضوءك أكمل</li>
+                <li>✅ كيف ترسم لوحة جميلة لتعليم الآخرين الوضوء</li>
+            </ul>
+            
+            <div class="verse" style="background: #f3e5f5; text-align: center; padding: 20px; border-radius: 20px;">
+                <p>قال تعالى في كتابه الكريم:</p>
+                <p style="font-size: 24px; font-weight: bold;">"إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ"</p>
+                <p>📖 سورة البقرة، الآية 222</p>
+            </div>
+            
+            <div class="reflection" style="background: #fff3e0; padding: 20px; border-radius: 20px;">
+                <h3>🤔 أسئلة للتفكير بعد الرحلة:</h3>
+                <p>1. كيف ستشعر عندما تصلي بعد وضوء صحيح؟</p>
+                <p>2. كيف يمكنك تعليم إخوانك الصغار أو أصدقائك كيفية الوضوء؟</p>
+                <p>3. ماذا تعلمت عن أهمية النية في الوضوء؟</p>
+            </div>
+            
+            <p style="text-align: center; font-size: 20px; margin-top: 20px;"><strong>لا تنسَ أن تشارك لوحتك مع معلمتك وزملائك!</strong></p>
+            <p style="text-align: center; font-size: 22px; color: #2e7d32;">✨ نتمنى لك دوام التوفيق والنجاح ✨</p>
+            
+            <div style="text-align: center;">
+                <button class="link-button" onclick="showPage('references')" style="background: #795548;">📚 انتقل إلى المراجع</button>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #2e7d32;">👨‍🎓 إعداد: زيدان بوكمة</p>
+        </div>
+        
+        <!-- ===================== صفحة المراجع ===================== -->
+        <div id="references" class="page">
+            <h2>📚 المراجع والمصادر</h2>
+            <p>هذه هي المصادر التي اعتمدنا عليها في تصميم هذه الرحلة المعرفية:</p>
+            
+            <div class="reference-list">
+                <h3>📖 المصادر الأساسية:</h3>
+                <ul>
+                    <li><strong>القرآن الكريم</strong> - سورة البقرة، الآية 222</li>
+                    <li><strong>الحديث الشريف</strong> - صحيح البخاري ومسلم (حديث عدم قبول الصلاة بغير وضوء)</li>
+                </ul>
+                
+                <h3>🎬 فيديوهات تعليم الوضوء:</h3>
+                <ul>
+                    <li><strong>تعلم الوضوء خطوة بخطوة / بداية جديدة</strong><br>
+                    <a href="https://youtu.be/cOzHH58eu40" target="_blank">https://youtu.be/cOzHH58eu40</a></li>
+                    <li><strong>تعليم الوضوء للأطفال - كلام كيدز</strong><br>
+                    <a href="https://youtu.be/6F1A4cpVmi8" target="_blank">https://youtu.be/6F1A4cpVmi8</a></li>
+                    <li><strong>Learn Ablution (Wudu) for kids - Kalam Kids</strong><br>
+                    <a href="https://youtu.be/_KvNueL8fhU" target="_blank">https://youtu.be/_KvNueL8fhU</a></li>
+                </ul>
+                
+                <h3>📚 القصة المصورة:</h3>
+                <ul>
+                    <li><strong>قصة "هيا نتعلم الوضوء"</strong> - Wonderland Stories<br>
+                    <a href="https://www.wonderland-stories.com/stories_pdf/%D9%82%D8%B5%D8%A9%20%D9%87%D9%8A%D8%A7%20%D9%86%D8%AA%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1.pdf" target="_blank">تحميل القصة (PDF)</a></li>
+                </ul>
+                
+                <h3>🛠️ أدوات التصميم:</h3>
+                <ul>
+                    <li><strong>Canva</strong> - لتصميم الملصقات والعروض<br>
+                    <a href="https://www.canva.com/" target="_blank">https://www.canva.com/</a></li>
+                </ul>
+            </div>
+            
+            <p style="margin-top: 30px; text-align: center; font-size: 18px; background: #f1f8e9; padding: 15px; border-radius: 15px;">
+                ✨ تم إعداد هذه الرحلة المعرفية بواسطة الطالب <strong>زيدان بوكمة</strong><br>
+                جامعة قطر - كلية التربية - قسم التربية الإسلامية ✨
+            </p>
+            
+            <div style="text-align: center;">
+                <button class="link-button" onclick="showPage('home')" style="background: #2e7d32;">🏠 العودة إلى الرئيسية</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>جامعة قطر - كلية التربية - قسم التربية الإسلامية</p>
+        <p>الرحلة المعرفية: كيف أتوضأ بشكل صحيح؟</p>
+        <div class="student-name">👨‍🎓 إعداد الطالب: زيدان بوكمة</div>
+    </div>
+</div>
+
+<script>
+    function showPage(pageId) {
+        var pages = document.querySelectorAll('.page');
+        for (var i = 0; i < pages.length; i++) {
+            pages[i].classList.remove('active-page');
+        }
+        document.getElementById(pageId).classList.add('active-page');
+        window.scrollTo(0, 0);
+    }
+</script>
+</body>
+  </html>
